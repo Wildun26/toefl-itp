@@ -1,5 +1,3 @@
-// Vercel Serverless Function: GET /api/generate  ->  { s: [15 soal Structure], w: [25 soal Written Expression] }
-// Wajib set Environment Variable ANTHROPIC_API_KEY di Vercel (opsional: CLAUDE_MODEL).
 const MODEL = process.env.CLAUDE_MODEL || "claude-sonnet-5-5";
 
 const GS = ["subject-verb agreement dengan inversi (There/Here, Only then)", "noun clause (what/that/whether/why/how) sebagai subjek atau objek", "reduced adjective clause (participial phrase: 'a bird living in...', 'a book written by...')",
