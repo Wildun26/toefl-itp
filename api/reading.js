@@ -1,5 +1,4 @@
-// Vercel Serverless Function: GET /api/reading?k=0..4  ->  { title, text, questions:[{q,o,a,e,k}] }
-// Dipanggil 5x paralel oleh index.html (satu per bacaan). Butuh ANTHROPIC_API_KEY.
+
 const MODEL = process.env.CLAUDE_MODEL || "claude-sonnet-5-5";
 const DOM = ["ilmu hayati (biologi, zoologi, botani)", "ilmu bumi dan antariksa", "sejarah dan ilmu sosial", "seni, sastra, dan musik", "teknologi, kedokteran, dan ekonomi"];
 const SEED = [
